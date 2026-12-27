@@ -1,66 +1,18 @@
-<p align="center">
-  <img src="./assets/profile-banner-v2.jpg" alt="Abstract trajectory and agent-system paths" width="100%">
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.webp">
+  <img src="assets/banner-light.webp" alt="Aiden Kim" width="100%">
+</picture>
 
-<h1 align="center">Aiden Kim</h1>
+### I like making the same model run faster on the same hardware.
 
-<p align="center">
-  KAIST Aerospace Engineering · MLAI Lab · Agent Infrastructure
-</p>
+Right now that's [Vein](https://github.com/AidenGeunGeun/Vein), a Mac app that turns a 55-minute class into text in about 10 seconds on an M4 Pro. Nothing leaves the Mac.
 
-<p align="center">
-  <a href="https://aidengeungeun.github.io">Website</a> ·
-  <a href="mailto:skybluejacket@kaist.ac.kr">Email</a> ·
-  <a href="https://x.com/VibeCodeAiden">X</a>
-</p>
+Before that, Heejun Lee and I made offline GRPO on a 119B model 15.9× faster on the same eight GPUs. It took 1st place in the Mistral Optimization track of the [Halo Competition](https://aidengeungeun.github.io/?cv#halo), with 1,011 teams from 63 countries taking part overall.
 
-I work on ML systems: sparse Mixture-of-Experts inference and LLM serving on Intel Gaudi and Apple Silicon. I also build tools for AI agents and have a background in aerospace guidance and control. I am an Aerospace Engineering undergraduate at KAIST, expected to graduate in February 2028.
+[My paper](https://arxiv.org/abs/2610.37386) is about how little of a Mixture-of-Experts model each token needs. Reading 17.8% of the routed-expert weights keeps 98.1% of the accuracy, and choosing which ones takes no calibration data. The [code](https://github.com/AidenGeunGeun/calibration-free-moe) runs in vLLM.
 
-## Now & recent
+I also build tools for the agents I work with. With [opencode-context-compress](https://github.com/AidenGeunGeun/opencode-context-compress), an agent whose session gets too long writes its own handoff and keeps going. [kaist-mail](https://github.com/AidenGeunGeun/kaist-mail) exists because my friends skipped school email over the login.
 
-- **[KAIST MLAI Lab](https://www.mlai-kaist.com/)** — Undergraduate researcher under Prof. Sung Ju Hwang, working on efficient MoE inference ([arXiv 2610.37386](https://arxiv.org/abs/2610.37386)) and heterogeneous LLM serving.
-- **DeepAuto.ai** (Aug–Sep 2026) — Full-time research engineer on a project basis; independently brought up Kimi K3 serving on Intel Gaudi 2 across 16 HPUs.
-- **Pathtent** — Co-founder & CTO, building a patent drafting and prior-art platform.
-- **Airbus Fly Your Ideas** — Led *In Vitro Firmware Red-Teaming*. We advanced to the mentored Round 2 from 360+ teams and did not advance to the three-team final.
+I study aerospace engineering at KAIST, do research at [MLAI Lab](https://www.mlai-kaist.com/), and I'm co-founder and CTO of [Pathtent](https://pathtent.ai).
 
-## Selected work
-
-- **[calibration-free-moe](https://github.com/AidenGeunGeun/calibration-free-moe)** — Code for *Channel Selection for Mixture-of-Experts Decoding Needs No Calibration Data* (vLLM + Triton).
-- **[recall](https://github.com/AidenGeunGeun/recall)** — Semantic memory for AI agents without carrying full session history.
-- **[transcribe-cli](https://github.com/AidenGeunGeun/transcribe-cli)** — Local document-to-Markdown extraction for PDFs, Office files, images, and more.
-- **[code-intel](https://github.com/AidenGeunGeun/code-intel)** — Lightweight code navigation and intelligence for agent workflows.
-- **[opencode-context-compress](https://github.com/AidenGeunGeun/opencode-context-compress)** — User-controlled context compression for long-running OpenCode sessions.
-- **[GraduateKAIST](https://github.com/AidenGeunGeun/GraduateKAIST)** — Private, client-side graduation planning for KAIST students.
-- **[PINN_Guidance](https://github.com/AidenGeunGeun/PINN_Guidance)** — Physics-informed neural networks for real-time aerospace guidance.
-
-[See the full project index →](https://aidengeungeun.github.io/#projects)
-
-## Research
-
-- **Calibration-free MoE activation sparsity** · first author · [arXiv 2610.37386](https://arxiv.org/abs/2610.37386) · 2026
-
-  Keeps 98.1% of full-model accuracy while reading 17.8% of routed-expert weights; MoE blocks run 1.60–1.90× faster than optimized vLLM at batch 1.
-
-- **Kimi K3 on Intel Gaudi 2** · DeepAuto.ai · Aug–Sep 2026
-
-  Brought up a 2.8-trillion-parameter MoE model on Gaudi 2 from scratch across 16 accelerators: 8.7 tok/s single-user decode, 26.6× faster MoE prefill.
-
-- **Heterogeneous LLM serving** · [KAIST MLAI Lab](https://www.mlai-kaist.com/) · 2026
-
-  DGX Spark prefill → Mac Studio MLX decode disaggregation in SGLang: +38.3% aggregate output throughput and −34.8% mean end-to-end latency versus one DGX Spark on Qwen3.6-35B-A3B.
-
-- **Long-context attention behavior** · 2026
-
-  Pilot experiments around RoPE degradation, attention sinks, and position addressability.
-
-- **Agentic completion reliability** · 2026
-
-  Studying whether intent-grounded, trajectory-aware stop gates can reduce false completion in long-horizon coding agents.
-
-- **Aerospace guidance** · 2024—2026
-
-  Missile range estimation, cooperative interception, and PINN-based trajectory generation; the PINN track is currently on hold.
-
-<p align="center">
-  <sub>Busan → Daejeon · KAIST Aerospace Engineering</sub>
-</p>
+[Website](https://aidengeungeun.github.io) · [CV](https://aidengeungeun.github.io/?cv) · [LinkedIn](https://www.linkedin.com/in/geunhyoung-aiden-kim-6788553a2/) · [X](https://x.com/VibeCodeAiden) · [Email](mailto:skybluejacket@kaist.ac.kr)
